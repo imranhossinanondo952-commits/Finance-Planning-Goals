@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "A comprehensive Bengali Expense Tracker with global currency support, interactive charts, and intelligent spending tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
